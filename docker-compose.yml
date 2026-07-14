@@ -1,0 +1,10 @@
+services:
+  edugenie:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file: .env
+    volumes:
+      - edugenie-data:/app/data
+volumes:
+  edugenie-data:
